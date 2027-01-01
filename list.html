@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <title>Hardest Roblox Tower List</title>
+    <style>
+        body { font-family: sans-serif; background: #121212; color: #fff; margin: 0; padding: 15px; }
+        h1 { text-align: center; font-size: 1.5em; margin-bottom: 15px; }
+        .search-box { margin-bottom: 20px; }
+        #search-input {
+            width: 100%;
+            padding: 12px 15px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            background: #1e1e1e;
+            color: #fff;
+            font-size: 1em;
+            box-sizing: border-box;
+            outline: none;
+        }
+        #search-input:focus { border-color: #ff4757; }
+        .no-results { text-align: center; color: #777; margin-top: 30px; font-size: 0.95em; }
+        .card { position: relative; background: #1e1e1e; border-radius: 10px; padding: 15px; margin-bottom: 15px; border: 1px solid #333; }
+        .diff-icon { position: absolute; top: 12px; right: 12px; width: 32px; height: 32px; object-fit: cover; border-radius: 6px; border: 1px solid #444; background: #121212; }
+        .top-row { display: flex; gap: 15px; align-items: center; padding-right: 38px; }
+        .tower-img { width: 95px; height: 95px; object-fit: cover; border-radius: 8px; background: #2a2a2a; flex-shrink: 0; }
+        .no-img { width: 95px; height: 95px; border-radius: 8px; background: #2a2a2a; flex-shrink: 0; display: flex; align-items: center; justify-content: center; color: #666; font-size: 0.75em; text-align: center; padding: 5px; box-sizing: border-box; }
+        h2 { margin: 0 0 8px 0; font-size: 1.15em; }
+        .rank { color: #ff4757; font-weight: bold; }
+        p { margin: 4px 0; color: #ccc; font-size: 0.9em; }
+        .diff-supreme {
+            font-weight: 900;
+            background: linear-gradient(to bottom, #2525ff 10%, #c832ff 95%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0px 0px 1px rgba(180, 100, 255, 0.35));
+        }
+        .diff-mint { color: #66ffcc; font-weight: bold; }
+        .diff-roorxd {
+            font-weight: 900;
+            background: linear-gradient(to bottom, #ffffff 15%, #111111 95%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0px 0px 1px rgba(255, 255, 255, 0.5));
+        }
+        iframe { width: 100%; height: 200px; border-radius: 8px; border: none; margin-top: 12px; }
+    </style>
+</head>
+<body>
+    <h1>Hardest Roblox Tower List</h1>
+    
+    <div class="search-box">
+        <input type="text" id="search-input" placeholder="Search tower name or acronym (e.g. ToTE)...">
+    </div>
+
+    <div id="list"></div>
+
+    <script>
+        const supremeIcon = "https://static.wikia.nocookie.net/jtohs-joke-towers/images/2/20/NewSquareSupreme.png/revision/latest?cb=20260402093305";
+        const jessIcon = "https://static.wikia.nocookie.net/jtohs-hardest-towers/images/f/f5/Jess2.png/revision/latest?cb=20240324101204";
+        const roorIcon = "https://static.wikia.nocookie.net/jtohs-hardest-towers/images/0/0f/Roorxd2.png/revision/latest?cb=20260618173912";
+
+        const towers = [
+            {
+                name: "Obelisk of Great Difficulty Chart (OoGDC)",
+                image: "https://static.wikia.nocookie.net/jtohs-joke-towers/images/6/62/OoGDC_Frame.png/revision/latest?cb=20230102082514",
+                floors: 62,
+                difficulty: "Mid Supreme (29.65)",
+                diffClass: "diff-supreme",
+                diffIcon: supremeIcon,
+                creator: "RarezitesYT",
+                verifier: "",
+                videoUrl: ""
+            },
+            {
+                name: "Tower of Tax Evasion (ToTE)",
+                image: "https://static.wikia.nocookie.net/jtohs-joke-towers/images/6/62/Tota_new.png/revision/latest?cb=20230810130015",
+                floors: 10,
+                difficulty: "Peak Jesus Ballin' (28.99)",
+                diffClass: "diff-mint",
+                diffIcon: jessIcon,
+                creator: "w1_wn, bicksinormus, solastroidxx, TheCandyCorn_JToH",
+                verifier: "",
+                videoUrl: ""
+            },
+            {
+                name: "Great Citadel of TooExtreme Difficulty Chart (GCoTEDC)",
+                image: "",
+                floors: 57,
+                difficulty: "High-Peak Jesus Ballin' (28.83)",
+                diffClass: "diff-mint",
+                diffIcon: jessIcon,
+                creator: "",
+                verifier: "",
+                videoUrl: ""
+            },
+            {
+                name: "STEEPLE OF HARD ARE RED DISHES (SoHARD)",
+                image: "",
+                floors: 5,
+                difficulty: "High-Peak Jesus Ballin' (28.82)",
+                diffClass: "diff-mint",
+                diffIcon: jessIcon,
+                creator: "WastefulKolyaka",
+                verifier: "",
+                videoUrl: ""
+            },
+            {
+                name: "Tower of Not Existing (ToNE)",
+                image: "",
+                floors: 10,
+                difficulty: "High Jesus Ballin' (28.77)",
+                diffClass: "diff-mint",
+                diffIcon: jessIcon,
+                creator: "",
+                verifier: "",
+                videoUrl: ""
+            },
+            {
+                name: "Tower of YOUR MOM (ToYM)",
+                image: "",
+                floors: 10,
+                difficulty: "High Jesus Ballin' (28.76)",
+                diffClass: "diff-mint",
+                diffIcon: jessIcon,
+                creator: "",
+                verifier: "",
+                videoUrl: ""
+            },
+            {
+                name: "tower pf Fuin jumps (tpFj)",
+                image: "https://static.wikia.nocookie.net/ktoh/images/8/8d/Super_Fuin_jumps_over_here_%28tpFj%29.png/revision/latest?cb=20261103014656",
+                floors: 10,
+                difficulty: "Mid Jesus Ballin' (28.45)",
+                diffClass: "diff-mint",
+                diffIcon: jessIcon,
+                creator: "Karinriine",
+                verifier: "",
+                videoUrl: ""
+            },
+            {
+                name: "Boba Citadel (BC)",
+                image: "https://static.wikia.nocookie.net/jtohs-joke-towers/images/6/6f/Screenshot_2025-09-01_124132.png/revision/latest?cb=20250901044149",
+                floors: 15,
+                difficulty: "Peak roorXD (27.98)",
+                diffClass: "diff-roorxd",
+                diffIcon: roorIcon,
+                creator: "StraightPwnee",
+                verifier: "claqqi",
+                videoUrl: ""
+            },
+            {
+                name: "Steeple of Baby Corp (SoBC)",
+                image: "https://static.wikia.nocookie.net/jtohs-joke-towers/images/c/cd/SoBC_Frame.png/revision/latest?cb=20250923154653",
+                floors: 5,
+                difficulty: "High-Peak roorXD (27.84)",
+                diffClass: "diff-roorxd",
+                diffIcon: roorIcon,
+                creator: "msdyc",
+                verifier: "",
+                videoUrl: ""
+            },
+            {
+                name: "Obelisk of Obama (OoO)",
+                image: "https://static.wikia.nocookie.net/jtohs-hardest-towers/images/e/e9/RobloxScreenShot20200817_100845121.png/revision/latest?cb=20200817141122",
+                floors: 31,
+                difficulty: "High roorXD (27.68)",
+                diffClass: "diff-roorxd",
+                diffIcon: roorIcon,
+                creator: "",
+                verifier: "",
+                videoUrl: ""
+            }
+        ];
+
+        const list = document.getElementById("list");
+        const searchInput = document.getElementById("search-input");
+
+        function renderList(query = "") {
+            list.innerHTML = "";
+            const q = query.toLowerCase().trim();
+            let found = 0;
+
+            towers.forEach((t, i) => {
+                if (q && !t.name.toLowerCase().includes(q)) return;
+                found++;
+
+                const imgHTML = t.image 
+                    ? `<img class="tower-img" src="${t.image}" alt="${t.name}" referrerpolicy="no-referrer">` 
+                    : `<div class="no-img">No Image</div>`;
+
+                const iconHTML = t.diffIcon 
+                    ? `<img class="diff-icon" src="${t.diffIcon}" alt="Difficulty Icon" referrerpolicy="no-referrer">` 
+                    : "";
+
+                list.innerHTML += `
+                    <div class="card">
+                        ${iconHTML}
+                        <div class="top-row">
+                            ${imgHTML}
+                            <div>
+                                <h2><span class="rank">#${i + 1}</span> ${t.name}</h2>
+                                <p><strong>Floors:</strong> ${t.floors}</p>
+                                <p><strong>Difficulty:</strong> <span class="${t.diffClass}">${t.difficulty}</span></p>
+                                ${t.creator ? `<p><strong>Creator:</strong> ${t.creator}</p>` : ""}
+                                ${t.verifier ? `<p><strong>Verifier:</strong> ${t.verifier}</p>` : ""}
+                            </div>
+                        </div>
+                        ${t.videoUrl ? `<iframe src="${t.videoUrl}" allowfullscreen></iframe>` : ""}
+                    </div>
+                `;
+            });
+
+            if (found === 0) {
+                list.innerHTML = `<div class="no-results">No towers found.</div>`;
+            }
+        }
+
+        searchInput.addEventListener("input", (e) => {
+            renderList(e.target.value);
+        });
+
+        renderList();
+    </script>
+</body>
+</html>
